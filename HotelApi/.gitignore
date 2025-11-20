@@ -1,0 +1,14 @@
+# Build folders
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+
+# VS files
+*.user
+*.suo
+.vscode/
+
+# Other
+*.log
